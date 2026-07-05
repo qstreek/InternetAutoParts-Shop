@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUTOPARTS - интернет-магазин автозапчастей</title>
+    <meta
+      name="description"
+      content="Лендинг интернет-магазина автозапчастей с VIN-поиском, подбором по модели, наличием на складах и кабинетом для СТО."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+      <div class="header-inner">
+        <a class="logo" href="#top" aria-label="AUTOPARTS">
+          <span>AUTO</span><strong>PARTS</strong>
+          <small>интернет-магазин автозапчастей</small>
+        </a>
+
+        <button class="catalog-button" type="button" aria-label="Открыть каталог">
+          <span class="hamburger" aria-hidden="true"></span>
+          Каталог
+        </button>
+
+        <nav class="main-nav" aria-label="Главная навигация" data-nav>
+          <a href="#vin">VIN-поиск</a>
+          <a href="#finder">Подбор по модели</a>
+          <a href="#delivery">Доставка</a>
+          <a href="#sto">Для СТО</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="phone-link" href="tel:+78005552491">
+            <strong>8 800 555-24-91</strong>
+            <span>Ежедневно 9:00-21:00</span>
+          </a>
+          <button class="icon-button" type="button" aria-label="Войти">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 21a8 8 0 0 0-16 0" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+          </button>
+          <button class="icon-button" type="button" aria-label="Избранное">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.7-7.5 1.1-1.1a5.5 5.5 0 0 0 0-7.8Z" />
+            </svg>
+          </button>
+          <button class="icon-button" type="button" aria-label="Корзина">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="8" cy="21" r="1" />
+              <circle cx="19" cy="21" r="1" />
+              <path d="M2.1 2.1h3l2.7 13.4a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6l1.6-8.4H6.1" />
+            </svg>
+          </button>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Открыть меню" data-menu-toggle>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-art" aria-hidden="true">
+          <span class="stripe stripe-one"></span>
+          <span class="stripe stripe-two"></span>
+          <span class="stripe stripe-three"></span>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">AUTO<span>PARTS</span> / подбор за 7 минут</p>
+          <h1>Нужна запчасть?<br /><span>Мы найдём!</span></h1>
+          <p class="hero-copy">
+            VIN-поиск, подбор по модели, аналоги, наличие, доставка, оплата и чат с менеджером в одном аккуратном интерфейсе.
+          </p>
+
+          <div class="hero-benefits" aria-label="Преимущества">
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18" /><circle cx="12" cy="12" r="8" /></svg>
+              Более 10 млн запчастей
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
+              Гарантия качества
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 11h4l3 3v3h-7z" /><circle cx="7" cy="18" r="2" /><circle cx="18" cy="18" r="2" /></svg>
+              Быстрая доставка
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M20 20v-6h-6M20 9A8 8 0 0 0 6.3 5.3L4 10M4 15a8 8 0 0 0 13.7 3.7L20 14" /></svg>
+              Возврат 14 дней
+            </span>
+          </div>
+
+          <form class="vin-search" id="vin" aria-label="Поиск по VIN">
+            <label for="vin-input">Найдём запчасти по VIN-коду</label>
+            <div class="vin-row">
+              <input id="vin-input" type="text" placeholder="Введите VIN или номер детали" />
+              <button class="primary-button" type="submit">Найти по VIN</button>
+              <span class="or-text">или</span>
+              <button class="dark-button" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14l-1.5-5.2A3 3 0 0 0 14.6 10H9.4a3 3 0 0 0-2.9 1.8L5 17Z" /><circle cx="7.5" cy="17.5" r="1.5" /><circle cx="16.5" cy="17.5" r="1.5" /></svg>
+                Подобрать по модели авто
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="hero-image-wrap">
+          <img src="assets/hero-autoparts.png" alt="Автомобиль и автозапчасти" class="hero-image" />
+        </div>
+      </section>
+
+      <section class="trust-strip section-shell" aria-label="Ключевые показатели">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v13H4zM8 7V4h8v3" /></svg>
+          <div><strong>10 000 000+</strong><span>запчастей в наличии</span></div>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" /></svg>
+          <div><strong>700+</strong><span>брендов</span></div>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 13 4 4L20 5" /></svg>
+          <div><strong>98%</strong><span>заказов в наличии</span></div>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 11h4l3 3v3h-7z" /></svg>
+          <div><strong>От 1 дня</strong><span>доставка по России</span></div>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4M16 2v4M3 10h18M5 5h14v16H5z" /></svg>
+          <div><strong>14 дней</strong><span>на возврат</span></div>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" /><path d="m9 12 2 2 4-4" /></svg>
+          <div><strong>100%</strong><span>оригинальные товары</span></div>
+        </div>
+      </section>
+
+      <section class="finder section-shell" id="finder">
+        <div class="finder-tabs" role="tablist" aria-label="Способ поиска">
+          <button type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13h16l-2-6H6z" /><circle cx="7" cy="17" r="2" /><circle cx="17" cy="17" r="2" /></svg>
+            VIN-поиск
+          </button>
+          <button class="active" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14l-1.5-5.2A3 3 0 0 0 14.6 10H9.4a3 3 0 0 0-2.9 1.8L5 17Z" /><circle cx="7.5" cy="17.5" r="1.5" /><circle cx="16.5" cy="17.5" r="1.5" /></svg>
+            Подбор по модели
+          </button>
+          <button type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v4H9zM5 11h14M7 21h10a2 2 0 0 0 2-2v-8H5v8a2 2 0 0 0 2 2Z" /></svg>
+            Поиск по артикулу
+          </button>
+          <button type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 17l9 5 9-5" /></svg>
+            Каталог брендов
+          </button>
+        </div>
+        <form class="finder-form">
+          <label>
+            Марка
+            <select><option>Выберите марку</option><option>BMW</option><option>Toyota</option><option>Skoda</option></select>
+          </label>
+          <label>
+            Модель
+            <select><option>Выберите модель</option><option>3 Series</option><option>Camry</option><option>Octavia</option></select>
+          </label>
+          <label>
+            Год выпуска
+            <select><option>Выберите год</option><option>2024</option><option>2021</option><option>2018</option></select>
+          </label>
+          <label>
+            Модификация
+            <select><option>Выберите модификацию</option><option>2.0 бензин</option><option>2.0 дизель</option><option>3.0 xDrive</option></select>
+          </label>
+          <button class="primary-button" type="submit">Найти запчасти</button>
+        </form>
+      </section>
+
+      <section class="market-layout section-shell">
+        <div class="content-column">
+          <div class="section-head">
+            <h2>Категории</h2>
+            <button class="section-link" type="button">Смотреть все</button>
+          </div>
+          <div class="category-grid" id="catalog">
+            <button class="category-card" type="button">
+              <img src="assets/brake.png" alt="Тормозная система" loading="lazy" />
+              <span>Тормозная система</span>
+            </button>
+            <button class="category-card" type="button">
+              <img src="assets/filter.png" alt="Фильтры" loading="lazy" />
+              <span>Фильтры</span>
+            </button>
+            <button class="category-card" type="button">
+              <img src="assets/steering-rack.png" alt="Подвеска и рулевое" loading="lazy" />
+              <span>Подвеска и рулевое</span>
+            </button>
+            <button class="category-card" type="button">
+              <img src="assets/engine.png" alt="Двигатель и выхлоп" loading="lazy" />
+              <span>Двигатель и выхлоп</span>
+            </button>
+            <button class="category-card" type="button">
+              <img src="assets/ecu.png" alt="Электрика и электроника" loading="lazy" />
+              <span>Электрика и электроника</span>
+            </button>
+            <button class="category-card" type="button">
+              <img src="assets/oil.png" alt="Масла и жидкости" loading="lazy" />
+              <span>Масла и жидкости</span>
+            </button>
+            <button class="category-card" type="button">
+              <img src="assets/mirror.png" alt="Кузовные детали" loading="lazy" />
+              <span>Кузовные детали</span>
+            </button>
+            <button class="category-card" type="button">
+              <img src="assets/headlight.png" alt="Оптика и свет" loading="lazy" />
+              <span>Оптика и свет</span>
+            </button>
+          </div>
+
+          <div class="section-head product-head">
+            <h2>Хиты продаж</h2>
+            <button class="section-link" type="button">Смотреть все</button>
+          </div>
+          <div class="product-grid" id="products">
+            <article class="product-card is-selected" tabindex="0" data-compat-title="Тормозной диск передний" data-compat-code="Brembo 09.9075.11" data-compat-img="assets/brake.png" data-analog-one="ATE 24.0122-0190.1" data-analog-two="Bosch 0 986 479 187" data-analog-three="TRW DF4452" data-price-one="3 450 ₽" data-price-two="3 150 ₽" data-price-three="3 050 ₽">
+              <button class="favorite" type="button" aria-label="Добавить в избранное">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l7.8-8.6a5.5 5.5 0 0 0 1-7.8Z" /></svg>
+              </button>
+              <img src="assets/brake.png" alt="Диск тормозной передний" loading="lazy" />
+              <h3>Диск тормозной передний Brembo 09.9075.11</h3>
+              <p class="rating">4.9 <span>(128)</span></p>
+              <div class="buy-row"><strong>4 350 ₽</strong><span class="stock">В наличии</span><button type="button" aria-label="В корзину">В корзину</button></div>
+            </article>
+            <article class="product-card" tabindex="0" data-compat-title="Фильтр масляный" data-compat-code="MANN-FILTER W 610/3" data-compat-img="assets/filter.png" data-analog-one="Mahle OC 90" data-analog-two="Bosch F 026 407 023" data-analog-three="Filtron OP 525/2" data-price-one="720 ₽" data-price-two="650 ₽" data-price-three="590 ₽">
+              <button class="favorite" type="button" aria-label="Добавить в избранное">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l7.8-8.6a5.5 5.5 0 0 0 1-7.8Z" /></svg>
+              </button>
+              <img src="assets/filter.png" alt="Фильтр масляный" loading="lazy" />
+              <h3>Фильтр масляный MANN-FILTER W 610/3</h3>
+              <p class="rating">4.8 <span>(96)</span></p>
+              <div class="buy-row"><strong>680 ₽</strong><span class="stock">В наличии</span><button type="button" aria-label="В корзину">В корзину</button></div>
+            </article>
+            <article class="product-card" tabindex="0" data-compat-title="Фара LED адаптивная левая" data-compat-code="Premium Line" data-compat-img="assets/headlight.png" data-analog-one="Hella 1EL 011 087-711" data-analog-two="TYC 20-17632-05-2" data-analog-three="Depo 444-11A7LMLDEM2" data-price-one="24 800 ₽" data-price-two="19 400 ₽" data-price-three="17 900 ₽">
+              <button class="favorite" type="button" aria-label="Добавить в избранное">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l7.8-8.6a5.5 5.5 0 0 0 1-7.8Z" /></svg>
+              </button>
+              <img src="assets/headlight.png" alt="Светодиодная фара" loading="lazy" />
+              <h3>Фара LED адаптивная левая Premium Line</h3>
+              <p class="rating">4.7 <span>(74)</span></p>
+              <div class="buy-row"><strong>22 900 ₽</strong><span class="stock">В наличии</span><button type="button" aria-label="В корзину">В корзину</button></div>
+            </article>
+            <article class="product-card" tabindex="0" data-compat-title="Рулевая рейка восстановленная" data-compat-code="RX-3100" data-compat-img="assets/steering-rack.png" data-analog-one="MSG BM 204" data-analog-two="TRW JRP 1023" data-analog-three="Bosch KS01001069" data-price-one="19 600 ₽" data-price-two="21 300 ₽" data-price-three="18 900 ₽">
+              <button class="favorite" type="button" aria-label="Добавить в избранное">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l7.8-8.6a5.5 5.5 0 0 0 1-7.8Z" /></svg>
+              </button>
+              <img src="assets/steering-rack.png" alt="Рулевая рейка" loading="lazy" />
+              <h3>Рулевая рейка восстановленная RX-3100</h3>
+              <p class="rating">4.8 <span>(118)</span></p>
+              <div class="buy-row"><strong>18 250 ₽</strong><span class="stock">В наличии</span><button type="button" aria-label="В корзину">В корзину</button></div>
+            </article>
+          </div>
+
+          <div class="section-head warehouse-head">
+            <h2>Наличие на складах</h2>
+            <button class="section-link" type="button">Смотреть все склады</button>
+          </div>
+          <div class="warehouse-grid" id="warehouses">
+            <article class="warehouse-card"><strong>Москва</strong><span>МКАД, 31 км, влад. 5</span><em>12 540 шт.</em><small>Сегодня до 21:00</small></article>
+            <article class="warehouse-card"><strong>Санкт-Петербург</strong><span>ул. Софийская, 8</span><em>8 320 шт.</em><small>Завтра до 12:00</small></article>
+            <article class="warehouse-card"><strong>Екатеринбург</strong><span>ул. Челябинская, 8Б</span><em class="warn">Под заказ</em><small>Срок 2-3 дня</small></article>
+            <article class="warehouse-card"><strong>Новосибирск</strong><span>ул. Петухова, 51А</span><em class="warn">Под заказ</em><small>Срок 2-4 дня</small></article>
+          </div>
+
+          <div class="service-info" id="delivery">
+            <article>
+              <h3>Быстрая доставка</h3>
+              <div class="mini-features">
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 11h4l3 3v3h-7z" /></svg>По всей России от 1 дня</span>
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11Z" /><circle cx="12" cy="10" r="2" /></svg>Пункты выдачи более 5 000 ПВЗ</span>
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v10H3zM14 11h4l3 3v3h-7z" /></svg>Курьером до двери от 1 дня</span>
+              </div>
+            </article>
+            <article>
+              <h3>Удобная оплата</h3>
+              <div class="mini-features">
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 10h18" /></svg>Картой онлайн без комиссии</span>
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7H14a3.5 3.5 0 0 1 0 7H6" /></svg>Наложенный платёж без предоплаты</span>
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM8 8h8M8 12h8M8 16h5" /></svg>Для юр. лиц с НДС и ЭДО</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <aside class="side-column" aria-label="Помощь и совместимость">
+          <section class="compat-card">
+            <h2>Аналоги и совместимость</h2>
+            <div class="compat-product">
+              <img src="assets/brake.png" alt="Тормозной диск" loading="lazy" data-compat-target="image" />
+              <div><strong data-compat-target="title">Тормозной диск передний</strong><span data-compat-target="code">Brembo 09.9075.11</span></div>
+            </div>
+            <ol class="analog-list">
+              <li><span data-compat-target="analog-one">ATE 24.0122-0190.1</span><strong data-compat-target="price-one">3 450 ₽</strong><em>В наличии</em></li>
+              <li><span data-compat-target="analog-two">Bosch 0 986 479 187</span><strong data-compat-target="price-two">3 150 ₽</strong><em>В наличии</em></li>
+              <li><span data-compat-target="analog-three">TRW DF4452</span><strong data-compat-target="price-three">3 050 ₽</strong><em>Под заказ</em></li>
+            </ol>
+            <button class="outline-button" type="button">Показать все аналоги (12)</button>
+            <div class="fit-list">
+              <h3>Подходит для</h3>
+              <p><strong>BMW 3 (E90)</strong><span>2005-2012</span><span>320i</span><span>2.0 л</span></p>
+              <p><strong>BMW 3 (F30)</strong><span>2012-2018</span><span>320i</span><span>2.0 л</span></p>
+            </div>
+            <button class="outline-button" type="button">Проверить совместимость</button>
+          </section>
+
+          <section class="chat-card inline-chat" aria-hidden="true">
+            <div class="chat-head"><strong>Чат с менеджером</strong><span>Онлайн</span></div>
+            <div class="chat-message manager"><strong>Алексей</strong><p>Здравствуйте! Чем могу помочь?</p><time>10:30</time></div>
+            <div class="chat-message client"><p>Нужен передний тормозной диск на BMW 3.</p><time>10:31</time></div>
+            <div class="chat-message manager"><strong>Алексей</strong><p>Проверю наличие и подберу оптимальный вариант.</p><time>10:31</time></div>
+            <form class="chat-input">
+              <input type="text" placeholder="Введите сообщение..." />
+              <button type="button" aria-label="Отправить">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z" /><path d="M22 2 11 13" /></svg>
+              </button>
+            </form>
+          </section>
+        </aside>
+      </section>
+
+      <section class="sto-panel section-shell" id="sto">
+        <div class="sto-copy">
+          <p class="eyebrow">Сервис-центр</p>
+          <h2>Кабинет для СТО</h2>
+          <p>Специальные условия и инструменты для автосервисов и магазинов: оптовые цены, отсрочка платежа, API и быстрые заказы.</p>
+          <div class="sto-list">
+            <span>Оптовые цены и скидки</span>
+            <span>Удобный поиск и подбор</span>
+            <span>История заказов и отчёты</span>
+            <span>Персональный менеджер</span>
+            <span>Поддержка 24/7</span>
+            <span>API и интеграции</span>
+          </div>
+          <a class="primary-button" href="#contacts">Подробнее для СТО</a>
+        </div>
+        <div class="sto-image-shell">
+          <div class="dashboard-mock" aria-label="Панель управления сервис-центра">
+            <div class="dashboard-sidebar">
+              <strong>AUTO<span>PARTS</span></strong>
+              <small>СТО кабинет</small>
+              <i></i><i></i><i></i><i></i>
+            </div>
+            <div class="dashboard-main">
+              <div class="dashboard-top">
+                <span>Заказы: <strong>342</strong></span>
+                <span>Выручка: <strong>1 245 600 ₽</strong></span>
+                <span>Наличие: <strong>3 256</strong></span>
+              </div>
+              <div class="dashboard-chart">
+                <svg viewBox="0 0 420 150" aria-hidden="true">
+                  <path d="M0 120 L70 96 L140 72 L210 88 L280 54 L350 70 L420 44" />
+                  <path d="M0 132 L70 112 L140 104 L210 116 L280 92 L350 100 L420 86" />
+                </svg>
+              </div>
+              <div class="dashboard-table">
+                <p><span>№ 5833</span><strong>BMW X5</strong><em>Новый</em></p>
+                <p><span>№ 5822</span><strong>Toyota Camry</strong><em>В работе</em></p>
+                <p><span>№ 5811</span><strong>Skoda Octavia</strong><em>Готов</em></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="why section-shell">
+        <div class="section-head">
+          <h2>Почему выбирают <span>AUTOPARTS</span></h2>
+        </div>
+        <div class="why-grid">
+          <article><strong>Оригинальные запчасти</strong><span>и аналоги проверенных брендов</span></article>
+          <article><strong>Широкий ассортимент</strong><span>более 10 млн позиций в одном месте</span></article>
+          <article><strong>Честные цены</strong><span>без лишних переплат и скрытых условий</span></article>
+          <article><strong>Гарантия качества</strong><span>и возврат в течение 14 дней</span></article>
+          <article><strong>Поддержка 24/7</strong><span>помогаем с подбором и заказом</span></article>
+          <article><strong>Акции каждый месяц</strong><span>персональные предложения клиентам</span></article>
+        </div>
+      </section>
+
+      <section class="brands section-shell">
+        <div class="section-head">
+          <h2>Популярные бренды</h2>
+        </div>
+        <div class="brand-row" aria-label="Бренды">
+          <span>BOSCH</span>
+          <span>MANN FILTER</span>
+          <span>brembo</span>
+          <span>NGK</span>
+          <span>KYB</span>
+          <span>MAHLE</span>
+          <span>TRW</span>
+          <span>DENSO</span>
+          <span>ZF</span>
+          <span>Continental</span>
+        </div>
+      </section>
+
+      <section class="reviews section-shell">
+        <div class="section-head">
+          <h2>Отзывы клиентов</h2>
+          <button class="section-link" type="button">Смотреть все отзывы</button>
+        </div>
+        <div class="review-grid" id="reviews">
+          <article class="review-card">
+            <div class="avatar">А</div>
+            <div>
+              <h3>Андрей, Москва</h3>
+              <p>Постоянно заказываю здесь запчасти. Всегда в наличии, быстрая доставка, адекватные цены. Менеджеры помогают с подбором.</p>
+              <span class="stars">★★★★★</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="avatar">И</div>
+            <div>
+              <h3>Ирина, Санкт-Петербург</h3>
+              <p>Отличный магазин. Подобрали нужные детали по VIN, прислали аналоги дешевле оригинала. Всё подошло идеально.</p>
+              <span class="stars">★★★★★</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="avatar">С</div>
+            <div>
+              <h3>Сергей, Екатеринбург</h3>
+              <p>Большой ассортимент и удобный сайт. Заказ пришёл на следующий день. Упаковано отлично.</p>
+              <span class="stars">★★★★★</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo footer-logo" href="#top">
+            <span>AUTO</span><strong>PARTS</strong>
+            <small>интернет-магазин автозапчастей</small>
+          </a>
+          <p>© 2016-2026 AutoParts. Все права защищены.</p>
+          <div class="socials" aria-label="Социальные сети">
+            <a href="#" aria-label="VK">VK</a>
+            <a href="#" aria-label="Telegram">TG</a>
+            <a href="#" aria-label="YouTube">YT</a>
+            <a href="#" aria-label="WhatsApp">WA</a>
+          </div>
+        </div>
+        <nav aria-label="Каталог">
+          <h3>Каталог</h3>
+          <a href="#">Тормозная система</a>
+          <a href="#">Фильтры</a>
+          <a href="#">Подвеска и рулевое</a>
+          <a href="#">Двигатель и выхлоп</a>
+          <a href="#">Все категории</a>
+        </nav>
+        <nav aria-label="Покупателям">
+          <h3>Покупателям</h3>
+          <a href="#">Доставка</a>
+          <a href="#">Оплата</a>
+          <a href="#">Возврат и обмен</a>
+          <a href="#">Гарантия</a>
+          <a href="#">Вопросы и ответы</a>
+        </nav>
+        <nav aria-label="Для СТО">
+          <h3>Для СТО</h3>
+          <a href="#">Оптовые цены</a>
+          <a href="#">Кабинет СТО</a>
+          <a href="#">API и интеграции</a>
+          <a href="#">Партнёрская программа</a>
+        </nav>
+        <div class="footer-contacts">
+          <h3>Контакты</h3>
+          <a href="tel:+78005552491">8 800 555-24-91</a>
+          <a href="mailto:info@autoparts.ru">info@autoparts.ru</a>
+          <p>Москва, ул. Автомоторная, 4</p>
+          <p>Ежедневно 9:00-21:00</p>
+          <button class="outline-light" type="button">Обратный звонок</button>
+        </div>
+        <div class="payments">
+          <h3>Принимаем к оплате</h3>
+          <div><span>VISA</span><span>Mastercard</span><span>МИР</span><span>СБП</span><span>Yandex Pay</span></div>
+        </div>
+      </div>
+      <button class="floating-chat" type="button" aria-label="Открыть чат" aria-controls="chat-panel" aria-expanded="false" data-chat-button>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7A8.4 8.4 0 0 1 4 11.5a8.5 8.5 0 1 1 17 0Z" /></svg>
+      </button>
+      <section class="chat-card chat-panel" id="chat-panel" aria-hidden="true" data-chat-panel>
+        <div class="chat-head">
+          <strong>Чат с менеджером</strong>
+          <span>Онлайн</span>
+          <button class="chat-close" type="button" aria-label="Закрыть чат" data-chat-close>×</button>
+        </div>
+        <div class="chat-message manager"><strong>Алексей</strong><p>Здравствуйте! Чем могу помочь?</p><time>10:30</time></div>
+        <div class="chat-message client"><p>Нужен передний тормозной диск на BMW 3.</p><time>10:31</time></div>
+        <div class="chat-message manager"><strong>Алексей</strong><p>Проверю наличие и подберу оптимальный вариант.</p><time>10:31</time></div>
+        <form class="chat-input">
+          <input type="text" placeholder="Введите сообщение..." />
+          <button type="button" aria-label="Отправить">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z" /><path d="M22 2 11 13" /></svg>
+          </button>
+        </form>
+      </section>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
